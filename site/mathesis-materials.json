@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "oeis-a188475-original-shifted-hankel",
-  "version": 4,
-  "repository_url": "https://github.com/mathesis-papers/oeis-a188475-original-shifted-hankel",
-  "site_url": "https://papers.trureturing.org/oeis-a188475-original-shifted-hankel/",
   "doi": "10.5281/zenodo.24415604",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/oeis-a188475-original-shifted-hankel",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/oeis-a188475-original-shifted-hankel/",
   "slides": [],
-  "visualizations": []
+  "version": 4,
+  "visualizations": [],
+  "work": "oeis-a188475-original-shifted-hankel"
 }
